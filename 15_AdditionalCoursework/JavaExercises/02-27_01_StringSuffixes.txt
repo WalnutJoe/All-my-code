@@ -1,0 +1,29 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    // public static boolean endOther(String a, String b){
+    //     String small, big;
+    //     if(a.length()<b.length()){
+    //         small = a.toLowerCase();
+    //         big = b.toLowerCase();
+    //     }
+    //     else{
+    //         small = b.toLowerCase();
+    //         big = a.toLowerCase();
+    //     }
+    //     return big.endsWith(small);
+    // }
+    
+    public static boolean endOther(String a, String b){
+        a = a.toLowerCase();
+        b = b.toLowerCase();
+        return a.endsWith(b) || b.endsWith(a);
+    }
+    
+    public static void main(String[] args) {
+        System.out.println(endOther("Hiabc", "abc"));
+        System.out.println(endOther("AbC", "HiaBc"));
+        System.out.println(endOther("abc", "abXabc"));
+    }
+}

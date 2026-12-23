@@ -1,0 +1,22 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        String sentence = "this is a setence with several words";
+        String[] words = sentence.split(" ");
+        for (String w : words){
+            for (char c : w.toCharArray())
+                System.out.print(c+" ");
+            System.out.println();
+        }
+        System.out.println("-----------------");
+        for (int i=0; i<words.length; i++){
+            String w =words[i];
+            for (int j=0; j<w.length(); j++){
+                System.out.print(w.charAt(j)+" ");
+            }
+            System.out.println();
+        }
+    }
+}

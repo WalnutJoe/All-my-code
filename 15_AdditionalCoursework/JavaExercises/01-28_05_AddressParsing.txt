@@ -1,0 +1,26 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.println("Please enter your address: ");
+        String address = input.nextLine();
+        
+        int positionOfSpace = address.indexOf(' ');//将第一个“ ”前面的东西记录下来
+        String number = address.substring(0, positionOfSpace);
+        
+        //int numericalValue = (int)number;
+        int numericalValue = Integer.parseInt(number);//将这个变成一个数字，才可以计算
+        
+        System.out.println(numericalValue+1);
+        System.out.println(numericalValue-1);
+        
+        System.out.println((numericalValue+1) + address.substring(positionOfSpace));
+        System.out.println((numericalValue-1) + address.substring(positionOfSpace));
+        
+        
+    }
+}

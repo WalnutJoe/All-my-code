@@ -1,0 +1,24 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        
+        String sentence = "This is a sentence with several words";
+        int positionOfSpace;
+        do{
+        positionOfSpace = sentence.indexOf(' ');
+        if (positionOfSpace >=0){
+            String first = sentence.substring(0, positionOfSpace);
+            System.out.println("[" + first + "]");
+            sentence = sentence.substring(positionOfSpace+1);
+            System.out.println(sentence);
+        }
+        else {
+            System.out.println("[" + sentence + "]");
+        }
+        } while (positionOfSpace >=0); //do while和while的区别是，do代表着先执行然后在检查是否循环
+        
+        
+    }
+}

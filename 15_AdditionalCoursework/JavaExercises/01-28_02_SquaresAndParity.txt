@@ -1,0 +1,18 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        //for(initializer; condition; increment)
+        for(int i=10; i<20; i++){
+            //10到20的数字数数，加上平方，循环
+            System.out.println(i + " " + i*i + " " + ((i%2==0)?"even":"oad"));
+        }
+        
+        for(int i=10; i<100; i=i+5){
+            //10到100的数字数数，每次+5，加上平方，循环
+            System.out.println(i + " " + i*i);
+        }
+        
+    }
+}

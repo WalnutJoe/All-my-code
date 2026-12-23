@@ -1,0 +1,25 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        
+        //找到x^2 + y^2 = 169
+        //y^2 = 169 - x^2
+        //y = sqrt(169 - x^2)
+        for (int x = -15; x<=15; x++){
+            double y = Math.sqrt(169 - x*x);
+            System.out.println(x + " " + y + " " + (x*x + y*y));
+        }
+        
+        for (int x = -16; x<= 16; x++){
+            for(int y = -16; y<= 16; y++){
+                System.out.println(x + " " + y + "->" + " " + (x*x + y*y));
+                if (x*x + y*y == 169)
+                    System.out.println("<----Solution!");
+            }
+        }
+        
+        System.out.println("Try programiz.pro");
+    }
+}

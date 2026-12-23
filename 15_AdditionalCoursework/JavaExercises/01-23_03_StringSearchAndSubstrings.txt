@@ -1,0 +1,21 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        
+        String sentence = "This is a string with several words";
+        
+        System.out.println(sentence);
+        System.out.println(sentence.indexOf(' '));//第一个“ ”在第几位，没有则输出-1
+        System.out.println(sentence.lastIndexOf(' '));//最后一个“ ”在第几位，没有则输出-1
+        System.out.println(sentence.substring(10, 29));//打印第10-28个字符
+        System.out.println(sentence.substring(15));//打印第15个字符到最后的全部
+        System.out.println(sentence.length());//一共有多少字符
+        System.out.println(sentence.contains("and"));//寻找那句话中是否有“and”
+        System.out.println(sentence.indexOf("and"));//寻找那句话中是否有“and”，有则显示第几位，否则输出-1
+        
+        
+        
+    }
+}

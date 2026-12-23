@@ -1,0 +1,50 @@
+public class NewClass2 {
+
+  // Follow the steps below to use this file
+
+  // 1. In the main file, create an instance of this class:
+  // NewClass2 instance2 = new NewClass2();
+
+  // 2. Call the method to get the greeting message:
+  // System.out.println(instance2.sayHelloFromNewClass());
+
+  public String sayHelloFromNewClass(){
+    return "Hello from New Class 2";
+  }
+  
+  public void handleKeyPress(){
+    int key = grid.checkLaseKeyPressed();
+    System.out.println(key);
+    if (key == 40){//down
+      grid.setImage(new Location(userRow,0), null);
+      userRow++;
+      if (userRow >= grid.getNumRows())
+        userRow = grid.getNumRows() - 1;
+      grid.setImage(new Location(userRow,0), "user.gif");
+    }
+    if (key == 38){//up
+      grid.setImage(new Location(userRow,0), null);
+      userRow--;
+      if (userRow < 0
+        userRow = 0;
+      grid.setImage(new Location(userRow,0), "user.gif");
+    }
+    
+  }
+  public void populateRightEdge(){
+    int randomRow = (int)(Math.random()*grid.getNumRpws());
+    grid.setImage(new Location(random,grid.getNumCols()-1), "get.gif");
+    randomRow = (int)(Math.random()*grid.getNumRpws());
+    grid.setImage(new Location(random,grid.getNumCols()-1), "avoid.gif");
+  }
+  public void scrollLeft(){
+    for(int row = 0; row<grid.getNumRows();row++){
+      for(int col = 0;col < grid.getNumCols()-1;col++){
+        String s = grid.getImage(new Location(row, col+1));
+        grid.serImage(new Location(row, col), s);
+      }
+      grid.setImage(new Location(Row, grid.getNumCols()-1), null);
+    }
+    grid.setImage(new Location(userRow, 0), "user.gif");
+  }
+}

@@ -1,0 +1,33 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        String sentence = "This is a sentence with several words";
+        int numSpaces = 0;
+        int numVowels = 0;
+        for(int i=10; i<sentence.length(); i++){
+            //使用循环检查每个字符是否是空格和元音，逐个打印出来，最后给出究竟有多少个。
+            char letter = sentence.charAt(i);
+            System.out.println(sentence.charAt(i));
+            if(letter == ' ')
+                numSpaces++;
+            if(letter == 'a' || letter == 'e' || letter == 'i' || letter == 'o' || letter == 'u')
+                numVowels++;
+        }
+        System.out.println("This sentence has " + numSpaces + " spaces");
+        System.out.println("This sentence has " + numVowels + " Vowels");
+        
+        
+        //codelab part 5 20680答案：
+        //k = 1;
+        //total = 0;
+        //while (k <= 50){
+        //    total = total + k*k;
+        //    k++;
+        //}
+        //
+        
+        
+    }
+}

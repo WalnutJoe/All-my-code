@@ -1,0 +1,28 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.println("Enter your name:");
+        String name = sc.nextLine();
+        
+        char firstLetter;
+        char secondLetter;
+        
+        firstLetter = name.charAt(0);
+        secondLetter = name.charAt(1);
+        
+        System.out.println("Your first lettets are:");
+        System.out.println(firstLetter);
+        System.out.println(secondLetter);
+        
+        System.out.print("Hello ");
+        if (Character.isUpperCase(firstLetter) == false)
+            System.out.print(Character.toUpperCase(firstLetter));
+            System.out.println(name.substring(1));
+        
+        
+    }
+}

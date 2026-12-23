@@ -1,0 +1,21 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int x = 6;
+        System.out.println(x>10?"big":"small");
+        
+        int numDogs = sc.nextInt();
+        int numCats = sc.nextInt();
+        int numPets = (numDogs<0?0:numDogs) + (numCats<0?0:numCats);//如果numdogs cats小于0，视为0
+        if (numPets == 1){
+            System.out.println("one");
+        }
+        else
+            System.out.println("more");
+        
+        System.out.println(numPets==1?"one":"more");
+    }
+}

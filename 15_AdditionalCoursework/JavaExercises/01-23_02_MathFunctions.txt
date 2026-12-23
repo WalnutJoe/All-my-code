@@ -1,0 +1,41 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        System.out.println(Math.sqrt(70));
+        System.out.println(Math.round(70.4));
+        System.out.println(Math.floor(23));
+        
+        System.out.println(Math.random());//0<=num<1
+        System.out.println(Math.random()*20);//0<=num<20
+        System.out.println(Math.random()*100);//0<=num<100
+        
+        System.out.println((int)(Math.random()*20));//20内整数，不包括20
+        System.out.println((int)(Math.random()*20)+1);//1-20整数
+        System.out.println((int)(Math.random()*20)+25);//25-45整数
+        
+        System.out.println((int)(Math.random()*63)+35);//63-97的整数
+        System.out.println((int)(Math.random()*(98-35+1))+35);//64-98的整数
+        
+        int r;
+        r = (int)(Math.random()*63)+35;
+        System.out.println("This number, " + r + ", is " + (r>50?(r>90?"Very big":"big"):(r<40?"Very small":"small")));
+        r = (int)(Math.random()*63)+35;
+        System.out.println("This number, " + r + ", is " + (r>50?(r>90?"Very big":"big"):(r<40?"Very small":"small")));
+        r = (int)(Math.random()*63)+35;
+        System.out.println("This number, " + r + ", is " + (r>50?(r>90?"Very big":"big"):(r<40?"Very small":"small")));
+        
+        //if (Math.random() < .5)
+        //    System.out.println("123");
+        //else if (Math.random() > .5)
+        //    System.out.println("312");
+        
+        double coinFlip = Math.random();
+        if (coinFlip < .5)
+            System.out.println("123");
+        else if (coinFlip > .5)
+            System.out.println("312");
+        
+    }
+}

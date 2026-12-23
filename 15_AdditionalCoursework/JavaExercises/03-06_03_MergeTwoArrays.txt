@@ -1,0 +1,30 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        int[] a = {7, 9, 12, 15, 22, 25, 27};
+        int[] b = {5, 10, 15, 20};
+        
+        int[] c = zip(a,b);
+        
+        for (int i=0; i<c.length; i++) 
+            System.out.print(c[i] + " ");
+    }
+    
+    public static int[] zip(int[] a, int[] b){
+        int [] output = new int [a.length + b.length];
+        int posA = 0, posB = 0, count = 0;
+        while (posA < a.length && posB < b.length) {
+            if (a[posA] < b[posB])
+                output[count++] = a[posA++];
+            else
+                output[count++] = b[posB++];
+        }
+        while (posA < a.length)
+            output[count++] = a[posA++];
+        while (posB < b.length)
+            output[count++] = b[posB++];
+        return output;
+    }
+}

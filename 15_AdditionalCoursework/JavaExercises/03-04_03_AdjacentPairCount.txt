@@ -1,0 +1,21 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        System.out.println(countPairs(new int[]{4, 4, 4, 4}));
+        System.out.println(countPairs(new int[]{1, 2, 3, 4, 5}));
+        System.out.println(countPairs(new int[]{1, 1, 2, 3, 3}));
+        System.out.println(countPairs(new int[]{1, 1, 2, 2, 2}));
+    }
+    public static int countPairs(int[] a){
+        int count = 0;
+        for (int i=0; i<a.length-1; i++){
+            if (a[i] == a[i + 1]){
+                count++;
+            }
+        }
+        return count;
+    }
+    
+}

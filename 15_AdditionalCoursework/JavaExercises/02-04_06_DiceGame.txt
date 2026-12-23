@@ -1,0 +1,29 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        
+        int dice1 = (int)(Math.random()*6)+1;
+        int dice2 = (int)(Math.random()*6)+1;
+        int comeOutRoll = dice1 + dice2;
+        System.out.println("Come Out Roll: " + dice1 + " + " + dice2 + " = " + comeOutRoll);
+        if (comeOutRoll == 7 || comeOutRoll == 11) {
+            System.out.println("You win!");
+        } else if (comeOutRoll == 2 || comeOutRoll == 3 || comeOutRoll == 12) {
+            System.out.println("Craps! You lose.");
+        } else {
+            int point = comeOutRoll;
+            System.out.println("Point is set to: " + point);
+            
+            int roll;
+            do {
+                dice1 = (int)(Math.random()*6)+1;
+                dice2 = (int)(Math.random()*6)+1;
+                roll = dice1 + dice2;
+                System.out.println("You rolled: " + dice1 + " + " + dice2 + " = " + roll);
+            } while (roll!=point&&roll!=7);
+            System.out.println(roll == point ?"You win!":"Craps! You lose.");
+        }
+    }
+}

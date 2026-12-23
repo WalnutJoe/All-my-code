@@ -1,0 +1,25 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        
+        String sentence = "This sentence has several words";
+        
+        int indexOfFirstSpace = sentence.indexOf(' ');
+        int indexOfSecondSpace = sentence.indexOf(' ', indexOfFirstSpace + 1);
+        int indexOfThirdSpace = sentence.indexOf(' ', indexOfSecondSpace + 1);
+        
+        String firstWord = sentence.substring(0, indexOfFirstSpace);
+        
+        if (indexOfSecondSpace == -1)
+        String secondWord = sentence.substring(indexOfFirstSpace+1, indexOfSecondSpace+1);
+        String thirdWord = sentence.substring(indexOfSecondSpace+1, indexOfThirdSpace+1);
+        
+        System.out.println(firstWord);
+        System.out.println(secondWord);
+        System.out.println(thirdWord);
+        
+        
+    }
+}

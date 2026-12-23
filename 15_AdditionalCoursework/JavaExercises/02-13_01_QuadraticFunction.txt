@@ -1,0 +1,21 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        
+        for (int i=-5; i<=5; i++){
+            double value = i + Math.random();
+            System.out.println(i + "f(" + i + ") = " + f(i));
+            
+        }
+        // public static int f(int x){
+        //     return x*x +x - 1;
+        // }
+        
+        
+    }
+    public static double f(double x){
+        return x*x +x - 1;
+    }
+}

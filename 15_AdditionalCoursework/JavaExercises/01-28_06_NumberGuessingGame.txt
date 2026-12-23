@@ -1,0 +1,41 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner Scanner = new Scanner(System.in);
+        int secret = (int)(Math.random()*10)+1;
+        System.out.println("debug: num is: " + secret);
+        System.out.println("Guess a number from 1-10.");
+        int guess1 = Scanner.nextInt();
+        if (guess1 == secret){//1 guess
+            System.out.println("You Win!");
+        }
+        else{
+            if (guess1 < secret)
+                System.out.println("Too low.");
+            else
+                System.out.println("Too high.");
+            int guess2 = Scanner.nextInt();
+            if (guess2 == secret){//2 guess
+                System.out.println("You Win!");
+            }
+            else{
+                if (guess1 < secret)
+                    System.out.println("Too low.");
+                else
+                    System.out.println("Too high.");
+                int guess3 = Scanner.nextInt();
+                if (guess3 == secret){//3 guess
+                    System.out.println("You Win!");
+                }
+                else{
+                    System.out.println("You Lose, the num is " + secret);
+                }
+            }
+        }
+        
+    }
+}

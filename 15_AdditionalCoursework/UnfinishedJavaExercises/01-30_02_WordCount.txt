@@ -1,0 +1,20 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        count = 0;
+        longest = 0;
+        while (stdin.hasNext()){
+        	String word = stdin.next();
+        	if (word.length() > longest){
+        		longest = word.length();
+        		count = 1;
+        	}
+        	else if (word.length() == longest){
+        		count++;
+        	}
+        }
+        }
+    }
+}

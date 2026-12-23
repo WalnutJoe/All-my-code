@@ -1,0 +1,18 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        String word1 = "cat";
+        String word2 = "doggy";
+        String word3 = "cat";
+        String word4 = "cathode";
+        String word5 = "zebra";
+        
+        System.out.println(word1.compareTo(word2));
+        System.out.println(word5.compareTo(word2));
+        System.out.println(word3.compareTo(word5));
+        System.out.println(word1.compareTo(word3));
+        System.out.println(word3.compareTo(word4));
+    }
+}

@@ -1,0 +1,32 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        System.out.println("How mant numbers shiould I list?");
+        int n = sc.nextInt();
+        int count = 1;
+        while(count <= n){//从1开始数数，数到输入的对应数字
+            System.out.println(count);
+            count++;
+        }
+        
+        int num = (int)(Math.random()*100)+1;
+        System.out.println(num);
+        while (num != 42){//随机数字，直到42停下
+            num = (int)(Math.random()*100)+1;
+            System.out.println(num);
+        }
+        
+        char letter = 'a';
+        while (letter <= 'z'){//从a开始到z
+            System.out.println(letter);
+            letter++;
+        }
+        
+    }
+}

@@ -1,0 +1,49 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        System.out.println(123);
+        System.out.println(10001010);
+        System.out.println(0b10001010);
+        
+        System.out.println(20);
+        System.out.println(0x20);
+        System.out.println(020);
+        System.out.println(0xABC);
+        
+        System.out.println(1234);
+        System.out.println(Integer.parseInt("1234",16));
+        System.out.println(Integer.toHexString(1234));
+        
+        //0xf = 15 //like this
+        
+        
+        Scanner input = new Scanner(System.in);
+        
+        System.out.println();
+        int chapter = input.nextInt();
+        System.out.println();
+        switch(chapter){
+            case 1:System.out.println("1");
+            case 2:System.out.println("2");
+            case 3:System.out.println("3");
+            case 4:System.out.println("4");
+            case 5:
+                System.out.println("5");
+                System.out.println("5s");
+                break;
+            case 6:System.out.println("6");
+            case 7:
+                System.out.println("7");
+                System.out.println("7s");
+                break;
+            case 8:System.out.println("8");
+            case 9:System.out.println("9");
+            case 10:System.out.println("10");
+            case 11:System.out.println("11");
+        }
+        
+        
+    }
+}

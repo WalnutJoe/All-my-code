@@ -1,0 +1,45 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        System.out.print("How fast was the vehicle going?");
+        int speed = input.nextInt();
+        System.out.print("What was the speed limit?");
+        int speedLimit = input.nextInt();
+        System.out.print("Was it a school or construction zone? (1 for yes, 2 for no)");
+        int isSchoolZone = input.nextInt();
+        int overspeed = speed - speedLimit;
+        if (speed < speedLimit-20)
+            System.out.print("Fine is $121");
+        else if (overspeed <=0)
+            System.out.println("Fine is $0");
+        else {
+            int fine = 0;
+            switch(isSchoolZone){
+                case 1:
+                    if (overspeed > 0 && overspeed <= 20)
+                        fine = 196;
+                    else if (overspeed > 20 && overspeed <= 40)
+                        fine = 253;
+                    else if (overspeed > 40 && overspeed <= 60)
+                        fine = 368;
+                    else if (overspeed > 60)
+                        fine = 483;
+                    break;
+                case 2:
+                    if (overspeed > 0 && overspeed <= 20)
+                        fine = 138;
+                    else if (overspeed > 20 && overspeed <= 40)
+                        fine = 196;
+                    else if (overspeed > 40 && overspeed <= 60)
+                        fine = 368;
+                    else if (overspeed > 60)
+                        fine = 483;
+            }
+            System.out.println("Fine is $" + fine);
+        }
+    }
+}

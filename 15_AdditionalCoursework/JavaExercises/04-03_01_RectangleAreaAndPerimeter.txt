@@ -1,0 +1,21 @@
+class Main {
+    private double width;
+    private double length;
+    
+    public Main (double width, double length){
+        this.width = width;
+        this.length = length;
+    }
+    public double getPerimeter(){
+        return 2 * (width+length);
+    }
+    public double getArea(){
+        return (width*length);
+    }
+    public void setWidth(){
+        this.width = width;
+    }
+    public void setLength(){
+        this.length = length;
+    }
+}

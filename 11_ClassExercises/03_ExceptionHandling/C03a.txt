@@ -1,0 +1,36 @@
+Part 1
+
+input 3
+I never crashed
+This line always will be printed
+
+input seven
+crashed from bad input
+This line always will be printed
+
+input 0
+crashed by dividing by zero
+This line always will be printed
+
+input 3.14
+crashed from bad input
+This line always will be printed
+
+
+Part 2
+
+input 1
+Exception caught in main: Alpha failed
+
+input 2
+Exception caught in main: Beta failed
+
+input 3
+failed at γ
+Beta β (uppercase Β)
+Alpha α (uppercase Α)
+
+input 4
+failed at δ
+Beta β (uppercase Β)
+Alpha α (uppercase Α)

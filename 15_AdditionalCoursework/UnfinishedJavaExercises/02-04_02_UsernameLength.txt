@@ -1,0 +1,21 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a username");
+        String user = sc.nextLine();
+        
+        while (user.lenght() < 8){ //经典循环的例子，先检查，然后循环。
+            System.out.println("Too short");
+            user = sc.nextLine();
+        }
+        
+        System.out.println("User name: " + user + " good!");
+        
+    }
+}

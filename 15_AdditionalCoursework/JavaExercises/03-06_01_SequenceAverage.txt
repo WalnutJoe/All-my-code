@@ -1,0 +1,32 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int [] nums = new int[1000];
+        System.out.println("Enter positive ints (enter a negative int to end)?");
+        //System.out.println("How many number to find an average of?");
+        int n = sc.nextInt();
+        int count = 0;
+        int sum = 0;
+        while (n>=0){
+            nums[count] = n;
+            //nums.set(count, n);
+            //nums.add(n);
+            count++;
+            sum += n ;
+            n = sc.nextInt();
+        }
+        System.out.println("You entered " + count + " number");
+        System.out.println("Their sum is " + sum);
+        double average = 1.0*sum/count;
+        System.out.println("Their average is " + average);
+        int countAboutAverage = 0;
+        for (int i=0; i<count; i++)
+            if (nums[i] > average)
+                countAboutAverage++;
+        System.out.println("The number of values about our average is: " + countAboutAverage);
+        //System.gc();
+    }
+}

@@ -1,0 +1,29 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    
+    
+    
+    public static void main(String[] args) {
+        
+        for(int i=3; i<=100; i++){
+            if (isPrime(i)){
+                System.out.print(i);
+            }
+        }
+        
+        System.out.println("");
+    }
+    
+    public static boolean isPrime(int num) {
+        for (int div = 2; div < num; div++){
+            if (num%div == 0){
+                return false;
+            }
+            return true;
+        }
+    }
+    
+    
+}

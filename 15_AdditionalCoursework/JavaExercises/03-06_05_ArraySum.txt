@@ -1,0 +1,12 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        int [] a = {6, 2, 3, 9, 55, 12, 47, 81, 23, 45};
+        int sum = 0;
+        for (int num : a)
+            sum += num;
+        System.out.println(sum);
+    }
+}

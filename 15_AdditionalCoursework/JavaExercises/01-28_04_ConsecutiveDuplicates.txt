@@ -1,0 +1,30 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        //codelab part 5 21008答案：??是吗？？
+        //7 5 6 6 5 4 4 4 9 4 1 6 -4
+        Scanner input = new Scanner(System.in);
+        System.out.println("Enter positive ints. Enter a negative int when done");
+        
+        int num = input.nextInt();
+        int prev = -1;
+        int count = 0;
+        //prev = num;
+        
+        while (num > 0){
+            //对于输入的数字串，计算连续重复数字的次数，重复1次算1，重复两次算2，知道遇见负数
+            if (num == prev){
+                count++;
+                System.out.println("Found another duplicate: " + num + ". Now total = " + count);
+            }
+            prev = num;
+            num = input.nextInt();
+        }
+        System.out.println("There are " + count + " consecutive duplicates");
+        
+    }
+}

@@ -1,0 +1,35 @@
+public class Highway {
+  private int numAutos;
+  private String type;
+  private int peakLimit;
+  public Highway(int numAutos, String type, int peakLimit){
+    this.numAutos = numAutos;
+    this.type = type;
+    this.peakLimit = peakLimit;
+  }
+  public void setNumAutos(int numAutos){
+    this.numAutos = numAutos;
+  }
+  public int getNumAutos(){
+    return numAutos;
+  }
+  public void setType(String type){
+    this.type = type;
+  }
+  public String getType(){
+    return type;
+  }
+  public void setPeakLimit(int peakLimit){
+    this.peakLimit = peakLimit;
+  }
+  public int getPeakLimit(){
+    return peakLimit;
+  }
+  public String toString(){
+    return "The Highway instance numAutos is " + numAutos + ", its type is " + type + ", and its peakLimit is " + peakLimit + ".";
+  }
+  public static void main(String[] args) {
+    Highway h = new Highway(3, "old", 140);
+    System.out.println(h);
+  }
+}

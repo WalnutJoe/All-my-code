@@ -1,0 +1,36 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+import java.util.Arrays;
+class Main {
+    public static void main(String[] args) {
+        int n = 5;
+        String message = "Hi everyone!";
+        System.out.println("value before method: " + n);
+        manyPrint(message, n);
+        System.out.println("value after method: " + n);
+        
+        int [] a = {6, 1, 3, 5};
+        System.out.println("Step 1: " + Arrays.toString(a));
+        System.out.println("address is " + a);
+        modify(a);
+        System.out.println("Step 2: " + Arrays.toString(a));
+        a = null;
+        //a = new int[] {1,2,3};
+        System.out.println("Step 3: " + Arrays.toString(a));
+    }
+    public static void modify(int[] a){
+        System.out.println("address is " + a);
+        a[0] = -1;
+        a[3] = 100;
+        a = null;
+        a = new int[] {1,2,3};
+        System.out.println("address is " + a);
+    }
+    public static void manyPrint(String s, int n){
+        System.out.println("method start: " + n);
+        while(n-- > 0){
+            System.out.println(n + " " + s);
+        }
+        System.out.println("method end: " + n);
+    }
+}

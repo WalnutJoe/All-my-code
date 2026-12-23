@@ -1,0 +1,49 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void printMultiple{
+        for (int)
+    }
+    
+    public static void main(String[] args) {
+        String s1 = "cat";
+        String s2 = "okanagan";
+        
+        System.out.println(capitalize(s1));
+        System.out.println(capitalize(s2));
+        
+        System.out.println(printMultiple(s2, 3));
+        System.out.println(printMultiple(s1, 5));
+        System.out.println(printMultiple("123 abc asdas", 4));
+        printMultiple(s2, 3)
+        printMultiple(s1, 5)
+        printMultiple("123 abc asdas", 4)
+        
+        String sentence = "A man, a plan, acanal... Panama!";
+        
+        
+    }
+    
+    public static String capitalize(String s){
+        char first = s.charAt(0);
+        first = Character.toUpperCase(first);
+        return first + s.substring(1).toLowerCase();
+        
+    }
+    public static String removeVowels(String s){
+        String output = "";
+        for(int i=0; i<s.length(); i++){
+            char letter = s.toLowerCase().charAt(i);
+            if (letter == 'a' || letter == 'e' || letter == 'i' || letter == 'o' || letter == 'u') {
+                
+            }
+            else {
+                output += letter;
+            }
+        }
+        
+        char 
+    }
+    
+}
