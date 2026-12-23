@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    background: #f3f6ff;
+}
+
+/* === SIDEBAR === */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: linear-gradient(135deg, #6c9dff, #6cabff);
+    padding: 25px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+    color: #fff;
+    position: fixed;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,0.35);
+}
+
+.logout {
+    margin-top: 30px;
+    background: rgba(255,0,0,0.4) !important;
+}
+
+.logout:hover {
+    background: rgba(255,0,0,0.6) !important;
+}
+
+/* === MAIN CONTENT === */
+.main {
+    margin-left: 250px;
+    padding: 40px;
+    width: calc(100% - 250px);
+}
+
+.main h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.main p {
+    color: #555;
+}
+
+/* === DASHBOARD CARDS === */
+.cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    width: 280px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.card a {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #6cabff;
+    color: #fff;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background: #4f94ff;
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster - About</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="about.css">
+</head>
+
+<body id="aboutPage">
+    <!-- Dark Mode Button -->
+    <button id="themeToggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a class="navbar-brand nav-brand" href="index.html">
+                <i class="fas fa-tasks me-2"></i>TaskMaster
+            </a>
+            <div class="navbar-nav flex-row">
+                <a class="nav-link text-white mx-3" href="index.html">Home</a>
+                <a class="nav-link text-white mx-3" href="tasks.html">Tasks</a>
+                <a class="nav-link text-white mx-3 active" href="about.html">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- text content of page -->
+    <div class="container main-container p-5">
+        <div class="text-center mb-5">
+            <h1 class="section-heading">About TaskMaster</h1>
+            <p class="lead text-muted">Simple task management for productive people</p>
+        </div>
+
+        <div class="project-info">
+            <h3 class="section-heading">Project Information</h3>
+            <p>
+                TaskMaster was developed as part of the <strong>COSC 219</strong> course project.
+                It allows you to create, manage, and organize tasks easily using localStorage
+                for persistent storage.
+            </p>
+        </div>
+
+        <div class="row mb-5 text-center">
+            <div class="col-md-4 mb-4">
+                <div class="feature-icon"><i class="fas fa-plus"></i></div>
+                <h5>Easy to Use</h5>
+                <p class="text-muted">Add tasks instantly with a simple interface</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+                <h5>Stay Organized</h5>
+                <p class="text-muted">Everything is kept tidy in one place</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="feature-icon"><i class="fas fa-search"></i></div>
+                <h5>Find Quickly</h5>
+                <p class="text-muted">Search or filter tasks anytime</p>
+            </div>
+        </div>
+
+        <h3 class="section-heading">Project Authors</h3>
+        <table class="authors-table mb-5">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Contribution</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Gurveer</strong></td>
+                    <td>index.html, main CSS, style.js, jQuery logic, Dark Mode Prototype</td>
+                </tr>
+                <tr>
+                    <td><strong>Jiaxuan</strong></td>
+                    <td>about.html, about.js, tasks.html, tasks.js, Dark mode adaptation</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- logo of used technologies -->
+        <div class="tech-section text-center">
+            <h4 class="mb-4">Built With Modern Web Technologies</h4>
+            <div class="row justify-content-center">
+                <div class="col-auto mx-3 tech-item">
+                    <i class="fab fa-html5 tech-icon text-danger"></i>
+                    <div>HTML5</div>
+                </div>
+                <div class="col-auto mx-3 tech-item">
+                    <i class="fab fa-css3-alt tech-icon text-primary"></i>
+                    <div>CSS3</div>
+                </div>
+                <div class="col-auto mx-3 tech-item">
+                    <i class="fab fa-js-square tech-icon text-warning"></i>
+                    <div>JavaScript</div>
+                </div>
+                <div class="col-auto mx-3 tech-item">
+                    <i class="fab fa-bootstrap tech-icon text-purple"></i>
+                    <div>Bootstrap</div>
+                </div>
+                <div class="col-auto mx-3 tech-item">
+                    <i class="fab fa-js tech-icon text-jquery"></i>
+                    <div>jQuery</div>
+                </div>
+            </div>
+        </div>
+<footer>
+        <div class="text-center mt-5 pt-4 border-top">
+            <p class="text-muted">2025 TaskMaster — COSC 219 Project</p>
+        </div>
+    </div>
+</footer>
+    <!-- JS links -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="about.js"></script>
+</body>
+</html>

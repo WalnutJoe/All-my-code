@@ -1,0 +1,87 @@
+/* === GLOBAL STYLES === */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #6c9dff, #6cabff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #fff;
+}
+
+/* === TITLE === */
+h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+/* === FORM === */
+form {
+    background: #ffffff;
+    padding: 35px 40px;
+    border-radius: 15px;
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+}
+
+/* === INPUT FIELDS === */
+form input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: #f7f7f7;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+form input:focus {
+    border-color: #6cabff;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(108,171,255,0.5);
+    outline: none;
+}
+
+/* === BUTTON === */
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #6cabff;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #4f94ff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(76,149,255,0.4);
+}
+
+/* === BOTTOM TEXT === */
+p {
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+p a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+
+p a:hover {
+    color: #eaf2ff;
+}

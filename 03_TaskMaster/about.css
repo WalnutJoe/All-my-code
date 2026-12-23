@@ -1,0 +1,243 @@
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #24292f;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Dark-mode page background (match index dark gradient) */
+body.dark-mode {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: #f8f9fa;
+}
+
+/* THEME TOGGLE BUTTON*/
+.theme-btn,
+#themeToggle {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  border: none;
+  font-size: 1.15rem;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1200;
+  transition: all 0.2s ease;
+}
+.theme-btn:hover,
+#themeToggle:hover {
+  transform: scale(1.05);
+}
+
+/* In dark mode make toggle a bit lighter so icon is visible */
+body.dark-mode .theme-btn,
+body.dark-mode #themeToggle {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+/*NAVBAR (transparent like index) */
+nav.navbar {
+  background: transparent;
+  color: white;
+}
+
+.nav-brand {
+  color: white !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.navbar .nav-link {
+  font-size: 1rem;
+  color: white !important;
+  cursor: pointer;
+}
+
+.navbar .nav-link:hover {
+  opacity: 0.8;
+}
+
+/*MAIN CONTAINER (card-like centered panel)*/
+.main-container {
+  background: rgba(255, 255, 255, 0.98);
+  border-radius: 14px;
+  box-shadow: 0 18px 40px rgba(8, 17, 54, 0.15);
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+  padding: 2.5rem;
+  transition: all 0.3s ease;
+}
+
+/* Small tweak for readability on strong gradient */
+.page-title {
+  color: #0b1a4a;
+}
+
+/* Dark mode: panel becomes dark but slightly translucent */
+body.dark-mode .main-container {
+  background: rgba(36, 40, 44, 0.78);
+  color: #e9eef8;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+/*INTRO / PROJECT INFO HIGHLIGHT*/
+.project-info {
+  background: rgba(28, 200, 138, 0.08);
+  border-left: 4px solid #1cc88a;
+  padding: 1.4rem;
+  border-radius: 6px;
+  margin-bottom: 1.75rem;
+  transition: background 0.25s ease, border-left-color 0.25s ease;
+}
+
+/* darker variant in dark mode for readability */
+body.dark-mode .project-info {
+  background: rgba(28, 200, 138, 0.1) !important;
+  border-left-color: #17a673 !important;
+}
+
+/*FEATURE ICONS*/
+.feature-icon {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  font-size: 1.8rem;
+  color: #4361ee;
+  transition: transform 0.25s ease, background 0.2s ease;
+}
+.feature-icon:hover {
+  transform: scale(1.08);
+}
+
+/* In dark mode make icons a bit brighter */
+body.dark-mode .feature-icon {
+  background: rgba(255, 255, 255, 0.04);
+  color: #a8c0ff;
+}
+
+/*AUTHORS TABLE*/
+.authors-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+.authors-table th,
+.authors-table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid rgba(11, 20, 40, 0.06);
+}
+.authors-table th {
+  background: rgba(255, 255, 255, 0.04);
+  color: #0b1a4a;
+  font-weight: 700;
+}
+.authors-table tr:hover {
+  background: rgba(11, 20, 40, 0.03);
+}
+
+/* Dark mode table adjustments */
+body.dark-mode .authors-table th {
+  background: rgba(255, 255, 255, 0.03) !important;
+  color: #cfe0ff !important;
+}
+body.dark-mode .authors-table td {
+  color: #dbe8ff;
+  border-bottom-color: rgba(255, 255, 255, 0.04) !important;
+}
+body.dark-mode .authors-table tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/*SECTION HEADING*/
+.section-heading {
+  color: #1830a6;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.06);
+}
+body.dark-mode .section-heading {
+  color: #9ab3ff !important;
+}
+
+/*TECHNOLOGY ICONS*/
+.tech-item {
+  transition: transform 0.25s ease;
+  display: inline-block;
+}
+.tech-item:hover {
+  transform: translateY(-6px);
+}
+.tech-icon {
+  font-size: 2.4rem;
+  display: block;
+}
+
+/*TEXT MUTED*/
+.text-muted {
+  color: rgba(11, 20, 40, 0.55);
+}
+body.dark-mode .text-muted {
+  color: rgba(235, 245, 255, 0.55) !important;
+}
+
+/*RESPONSIVE TWEAKS*/
+@media (max-width: 767px) {
+  .main-container {
+    padding: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .feature-icon {
+    width: 62px;
+    height: 62px;
+  }
+}
+
+/*EXTRA: ensure buttons/links remain visible in dark mode */
+a.nav-link.active {
+  text-decoration: underline;
+}
+
+/* Make sure any card-like element gets dark-mode treatment if added later */
+.main-container .card,
+body.dark-mode .card {
+  background: transparent;
+  border: none;
+}
+
+/*Fallbacks & small polish*/
+/* Ensure forms, inputs if any inside about page readable in dark-mode */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background: rgba(255, 255, 255, 0.03) !important;
+  color: #e6eefc !important;
+  border-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+/* ensure footer text visibility */
+body.dark-mode .main-container .text-muted {
+  color: rgba(235, 245, 255, 0.6) !important;
+}
+
+nav.navbar {
+  padding-right: 40px;
+}

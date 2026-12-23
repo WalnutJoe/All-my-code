@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f5f7ff;
+}
+
+/* === MAIN CONTAINER === */
+.product-container {
+    display: flex;
+    gap: 40px;
+    padding: 50px;
+    max-width: 1100px;
+    margin: auto;
+    background: #fff;
+    border-radius: 20px;
+    margin-top: 60px;
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.1);
+}
+
+/* === PRODUCT IMAGE AREA === */
+.product-image img {
+    width: 420px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+}
+
+/* === DETAILS AREA === */
+.product-details {
+    flex: 1;
+    padding-top: 20px;
+}
+
+.product-details h1 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.product-details h2 {
+    color: #ff6cab;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* === DESCRIPTION === */
+.desc {
+    color: #555;
+    line-height: 1.7;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* === ADD TO CART BUTTON === */
+.add-cart {
+    background: linear-gradient(135deg, #ff6cab, #ff9d6c);
+    color: #fff;
+    border: none;
+    padding: 14px 20px;
+    font-size: 17px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 200px;
+}
+
+.add-cart:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(255,108,171,0.35);
+}
+
+/* === BACK BUTTON === */
+.back {
+    display: inline-block;
+    margin-top: 25px;
+    color: #6c9dff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.back:hover {
+    color: #547bff;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media(max-width: 900px) {
+    .product-container {
+        flex-direction: column;
+        padding: 25px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .product-image img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .add-cart {
+        width: 100%;
+    }
+}

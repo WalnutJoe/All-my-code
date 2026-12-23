@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f3f6ff;
+}
+
+.container {
+    width: 90%;
+    margin: 40px auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Add Product Button */
+.add-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #6cabff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #4f94ff;
+    box-shadow: 0 5px 15px rgba(79,148,255,0.3);
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background: #6c9dff;
+    color: #fff;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f0f3ff;
+}
+
+/* Product Image */
+.prod-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Description */
+.desc {
+    max-width: 300px;
+}
+
+/* Action Buttons */
+.edit, .delete {
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.edit {
+    background: #ffc107;
+    color: #fff;
+}
+
+.edit:hover {
+    background: #e0a800;
+}
+
+.delete {
+    background: #ff4d4d;
+    color: #fff;
+    margin-left: 5px;
+}
+
+.delete:hover {
+    background: #d63030;
+}

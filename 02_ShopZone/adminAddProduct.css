@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #6c9dff, #6cabff);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #fff;
+    font-size: 30px;
+    text-shadow: 0px 3px 10px rgba(0,0,0,0.3);
+}
+
+/* === FORM CONTAINER === */
+.form-container {
+    background: #fff;
+    width: 450px;
+    padding: 35px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.2);
+}
+
+/* === LABELS === */
+label {
+    display: block;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* === INPUT FIELDS === */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: #f7f7f7;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #6cabff;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(108,171,255,0.5);
+    outline: none;
+}
+
+/* === BUTTON === */
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #6cabff;
+    border: none;
+    color: #fff;
+    font-size: 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4f94ff;
+    transform: translateY(-3px);
+    box-shadow: 0px 10px 20px rgba(79,148,255,0.4);
+}

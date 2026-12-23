@@ -1,0 +1,345 @@
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+body.dark-mode {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: #f8f9fa;
+}
+
+/*    
+NAVIGATION BAR (Matches tasks.html)
+*/
+nav.navbar {
+  background: transparent;
+  color: white;
+}
+
+.nav-brand {
+  color: white !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.navbar .nav-link {
+  font-size: 1rem;
+  color: white !important;
+  cursor: pointer;
+}
+
+.navbar .nav-link:hover {
+  opacity: 0.8;
+}
+
+/* Theme toggle button (for index.html) */
+.theme-toggle {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.3rem;
+  margin-left: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+}
+
+.dark-mode .theme-toggle {
+  color: #f8f9fa;
+}
+
+/*    
+MAIN CONTAINER STYLING
+*/
+.main-container {
+  background: rgb(255, 255, 255);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  padding: 25px;
+  transition: all 0.3s ease;
+}
+
+.dark-mode .main-container {
+  background: #343a40;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  color: #f8f9fa;
+}
+
+/*   
+BUTTONS
+*/
+.btn-primary {
+  background: #4361ee;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+
+.btn-primary:hover {
+  background: #3a0ca3;
+  transform: translateY(-2px);
+}
+
+/*    
+INPUTS & FORMS
+*/
+.form-control,
+.form-select {
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.dark-mode .form-control,
+.dark-mode .form-select {
+  background: #495057;
+  color: #f8f9fa;
+  border-color: #6c757d;
+}
+
+.dark-mode .form-control:focus,
+.dark-mode .form-select:focus {
+  border-color: #4361ee;
+  box-shadow: 0 0 0 0.25rem rgba(67, 97, 238, 0.3);
+}
+
+/*    
+CARDS
+*/
+.stats-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.dark-mode .stats-card {
+  background: #495057;
+  color: #f8f9fa;
+}
+
+.stats-number {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.theme-btn {
+  position: fixed;
+  top: 15px;
+  right: 20px;
+  border: none;
+  font-size: 1.3rem;
+  background: #4e73df;
+  color: #fff;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  z-index: 999;
+}
+
+.theme-btn,
+#themeToggle {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  border: none;
+  font-size: 1.15rem;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1200;
+  transition: all 0.2s ease;
+}
+
+.theme-btn:hover,
+#themeToggle:hover {
+  transform: scale(1.05);
+}
+
+/* In dark mode make toggle a bit lighter so icon is visible */
+body.dark-mode .theme-btn,
+body.dark-mode #themeToggle {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+/*    
+TASK CARDS (index.html + tasks.html)
+*/
+.task-card {
+  border: none;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+  margin-bottom: 15px;
+  border-left: 4px solid #4361ee;
+}
+
+.task-card:hover {
+  transform: translateY(-3px);
+}
+
+.task-card.completed {
+  border-left-color: #28a745;
+  opacity: 0.85;
+}
+
+.task-card.overdue {
+  border-left-color: #dc3545;
+}
+
+.completed .task-title {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/*    
+FILTER CARD (tasks.html)
+*/
+.filter-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.dark-mode .filter-card {
+  background: #495057;
+}
+
+/*    
+EMPTY STATE
+*/
+#emptyState {
+  display: none;
+}
+
+.text-muted {
+  opacity: 0.8;
+}
+
+.dark-mode .text-muted {
+  color: #ced4da !important;
+}
+
+/* 
+   DARK MODE OVERRIDES
+*/
+
+/* Bootstrap*/
+.dark-mode .card {
+  background: #3c3f44 !important;
+  color: #f8f9fa !important;
+  border-color: #555 !important;
+}
+
+/* task-card  */
+.dark-mode .task-card {
+  background: #3c3f44 !important;
+  color: #f8f9fa !important;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* card-body  */
+.dark-mode .card-body {
+  background: #3c3f44 !important;
+}
+
+.dark-mode .btn-outline-danger {
+  color: #ff6b6b;
+  border-color: #ff6b6b;
+}
+
+.dark-mode .btn-outline-danger:hover {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+/* Bootstrap alert  */
+.dark-mode .alert {
+  background: #2f3136 !important;
+  color: #f8f9fa !important;
+  border-color: #444 !important;
+}
+
+/* checkbox  */
+.dark-mode .form-check-input {
+  background: #555 !important;
+  border-color: #777 !important;
+}
+
+.dark-mode .form-check-input:checked {
+  background-color: #4361ee !important;
+}
+
+/* muted  */
+.dark-mode .text-muted {
+  color: #bfc4c9 !important;
+}
+
+nav.navbar {
+  padding-right: 40px;
+}
+
+/* optimising web page to avoid overlapping */
+
+@media (max-width: 576px) {
+  .stats-card {
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 18px;
+  }
+
+  .stats-number {
+    font-size: 1.6rem;
+    margin-bottom: 4px;
+  }
+
+  .stats-card small {
+    font-size: 0.85rem;
+  }
+
+  .row > [class*="col-"] {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 767px) {
+  .stats-card {
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+
+  .stats-number {
+    font-size: 1.7rem;
+  }
+
+  .stats-card small {
+    font-size: 0.85rem;
+  }
+
+  .row > [class*="col-"] {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
